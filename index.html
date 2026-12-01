@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>인하공전 마켓 · InhaTC Campus Market</title>
+    <meta name="description" content="같은 캠퍼스 학우끼리, 공강 10분 만에 끝내는 인하공전 전용 안심 직거래 마켓플레이스" />
+    <meta property="og:title" content="인하공전 마켓 · InhaTC Campus Market" />
+    <meta property="og:description" content="같은 캠퍼스 학우끼리, 공강 10분 만에 끝내는 인하공전 전용 안심 직거래 마켓플레이스" />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+    <link
+      rel="stylesheet"
+      as="style"
+      crossorigin
+      href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"
+    />
+    <script>
+      window.addEventListener(
+        'error',
+        function (event) {
+          var src = event && event.filename ? String(event.filename) : '';
+          var msg = event && event.message ? String(event.message) : '';
+          if (
+            (src.indexOf('chrome-extension://') === 0 ||
+              src.indexOf('moz-extension://') === 0) &&
+            msg.indexOf('Cannot set property fetch') !== -1
+          ) {
+            event.preventDefault();
+            event.stopImmediatePropagation();
+          }
+        },
+        true
+      );
+    </script>
+  </head>
+  <body class="bg-[#EAEEF5] text-[#111827] antialiased selection:bg-[#4C47E8]/15 selection:text-[#4C47E8]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
